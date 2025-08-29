@@ -1,0 +1,15 @@
+Imports System.Windows.Forms
+
+Namespace Forms
+    Public Partial Class MainFormDesign
+        Inherits Form
+
+        Public Sub New()
+            InitializeComponent()
+        End Sub
+
+    End Class
+End Namespace
+
+
+
